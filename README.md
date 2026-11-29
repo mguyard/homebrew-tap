@@ -25,7 +25,7 @@
       <h3><a href="https://github.com/mguyard/Recto">Recto</a></h3>
       Select an email signature, a business card or a list of attendees: Recto turns it into a contact card, ready to check. Analysis runs entirely on your Mac.
       <br /><br />
-      <code>brew install --cask mguyard/tap/recto</code>
+      <code>brew tap mguyard/tap && brew trust --cask mguyard/tap/recto && brew install --cask recto</code>
       <br /><br />
       <img src="https://img.shields.io/github/v/release/mguyard/Recto?label=version&color=6D55F0" alt="Recto version" />
       <img src="https://img.shields.io/badge/macOS-26%20Tahoe%2B-5A86FF" alt="macOS 26 Tahoe or later" />
@@ -36,13 +36,15 @@
 ## Usage
 
 ```bash
-brew install --cask mguyard/tap/recto      # install
+brew tap mguyard/tap                       # add this tap
+brew trust --cask mguyard/tap/recto        # trust the cask (required for taps outside Homebrew's official repository)
+brew install --cask recto                  # install
 brew upgrade                               # update all your apps, Recto included
 brew uninstall --cask recto                # uninstall
 brew uninstall --zap --cask recto          # uninstall and erase the app's settings
 ```
 
-`brew install` adds this tap automatically. To add it on its own: `brew tap mguyard/tap`.
+Homebrew only loads casks from third-party taps that you trust: `brew trust` is needed once per cask. Review the cask first if you like: [`Casks/recto.rb`](Casks/recto.rb).
 
 > [!NOTE]
 > These apps are signed but not notarized by Apple. The first time you open one, macOS blocks it: open **System Settings › Privacy & Security** and click **Open Anyway**. You only need to do this once per app.

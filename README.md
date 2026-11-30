@@ -31,6 +31,22 @@
       <img src="https://img.shields.io/badge/macOS-26%20Tahoe%2B-5A86FF" alt="macOS 26 Tahoe or later" />
     </td>
   </tr>
+  <tr>
+    <td align="center" width="120">
+      <a href="https://github.com/mguyard/Soon">
+        <img src="https://raw.githubusercontent.com/mguyard/Soon/main/Packaging/Icon/AppIcon.svg" width="88" alt="Soon icon" />
+      </a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/mguyard/Soon">Soon</a></h3>
+      The time until your next meeting in the menu bar, one shortcut to join it, an alert just before it starts, and your next free slots in one click. Everything stays on your Mac.
+      <br /><br />
+      <code>brew tap mguyard/tap && brew trust --cask mguyard/tap/soon && brew install --cask soon</code>
+      <br /><br />
+      <img src="https://img.shields.io/github/v/release/mguyard/Soon?label=version&color=6D55F0" alt="Soon version" />
+      <img src="https://img.shields.io/badge/macOS-27%2B-5A86FF" alt="macOS 27 or later" />
+    </td>
+  </tr>
 </table>
 
 ## Usage
@@ -44,7 +60,7 @@ brew uninstall --cask recto                # uninstall
 brew uninstall --zap --cask recto          # uninstall and erase the app's settings
 ```
 
-Homebrew only loads casks from third-party taps that you trust: `brew trust` is needed once per cask. Review the cask first if you like: [`Casks/recto.rb`](Casks/recto.rb).
+Homebrew only loads casks from third-party taps that you trust: `brew trust` is needed once per cask. Replace `recto` with `soon` for Soon. Review the casks first if you like: [`Casks/recto.rb`](Casks/recto.rb), [`Casks/soon.rb`](Casks/soon.rb).
 
 > [!NOTE]
 > These apps are signed but not notarized by Apple. The first time you open one, macOS blocks it: open **System Settings › Privacy & Security** and click **Open Anyway**. You only need to do this once per app.

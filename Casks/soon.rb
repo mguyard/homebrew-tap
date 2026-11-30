@@ -1,6 +1,6 @@
 cask "soon" do
-  version "1.0.3"
-  sha256 "ebc0768f8183cf29ca02fbeed53e414789d662ee2494dcbbc72a21984e74dbf0"
+  version "1.0.4"
+  sha256 "06d67a256b33193a35273ce1fabb432c3b7b7feeb7b2d8adca1acbfb2bf849d5"
 
   url "https://github.com/mguyard/Soon/releases/download/v#{version}/Soon.dmg"
   name "Soon"

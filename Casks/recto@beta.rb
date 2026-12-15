@@ -1,6 +1,6 @@
 cask "recto@beta" do
-  version "1.4.0-beta.3"
-  sha256 "cd72671bcd53a0235c9129a04000fcd143d7e95c9c8f54fcf90663fbdab686c4"
+  version "1.4.0-beta.4"
+  sha256 "39f097599f53f725ab092ad4e2a194ce9abee9740bac9545256f1054f2869c64"
 
   url "https://github.com/mguyard/Recto/releases/download/v#{version}/Recto.dmg"
   name "Recto"
